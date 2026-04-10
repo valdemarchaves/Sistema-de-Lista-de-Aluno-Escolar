@@ -1,0 +1,27 @@
+body{
+    font-family: cursive,Arial, Helvetica, sans-serif;
+    padding: 40px;
+    text-align: center;
+}
+input{
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 100px;
+}
+button{
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 100px;
+    background-color:oklch(46.006% 0.1823 260.142);
+    cursor: pointer;
+    color: aliceblue;
+}
+button:hover{
+    background-color: oklch(55.918% 0.15148 263.909);
+    font-family: Papyrus;
+}
+#resultado{
+    margin: 15px;
+    font-size: 16px;
+    font-weight: bold;
+}

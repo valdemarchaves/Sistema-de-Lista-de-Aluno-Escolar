@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="revisao.css" rel="stylesheet">
+    <title>CEJAB - Portal</title>
+</head>
+<body>
+    <h1>CEJAB</h1>
+    <H2>Colegio Estadual Juventude Anonima Brasileira</H2>
+<br>
+    <h1>Verificador de nome</h1>
+    <input type="text" placeholder="Digite o seu nome" id="nomeInput">
+    <button onclick="verificarNome()">Verificar</button>
+    <div id="resultado"></div>
+<br>
+    <h1>Adicionar nome</h1>
+    <input type="text" placeholder="Digite o nome a ser adicionado" id="addNome">
+    <button onclick="addNome()">Adicionar</button><br>
+    <div id="resultado2"></div>
+<br>
+ 
+    <br><br>
+    <button onclick="excluirNome()">Excluir ultimo nome</button>
+    <div id="resultadoDelete"></div>
+    
+    <button onclick="quantAlunos()">Quantidade de Alunos</button>
+    <div id="resultadoQuant"></div>
+
+    <button onclick="LimparLista()">Limpar lista</button>
+    <div id="resultadoZerar"></div>
+</body>
+<script src="revisao.js"></script>
+</html>
